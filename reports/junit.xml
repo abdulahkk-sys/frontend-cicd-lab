@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites name="vitest tests" tests="1" failures="0" errors="0" time="0.043136428">
+    <testsuite name="src/App.test.jsx" timestamp="2026-12-20T09:11:47.931Z" hostname="abdullahkaleem-VMware-Virtual-Platform" tests="1" failures="0" errors="0" skipped="0" time="0.043136428">
+        <testcase classname="src/App.test.jsx" name="renders student name and roll number" time="0.040726205">
+        </testcase>
+    </testsuite>
+</testsuites>
